@@ -1,4 +1,4 @@
-# Testing project on githud
+# Testing project on github
 
 Test project
 

@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaPulse - A modern, responsive, and interactive digital showcase created with HTML5, CSS3, and vanilla JavaScript.">
+  <title>NovaPulse | Modern Digital Experience & Studio</title>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessibility: Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="container announcement-content">
+      <span class="announcement-tag">New</span>
+      <p>Discover our interactive 2026 design system release. Explore live features below!</p>
+      <button class="announcement-close" id="announcement-close" aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="NovaPulse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 2L3 9L16 16L29 9L16 2Z" fill="currentColor" fill-opacity="0.9"/>
+            <path d="M3 16L16 23L29 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 23L16 30L29 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Nova<span>Pulse</span></span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+          <li class="nav-item"><a href="#showcase" class="nav-link">Showcase</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <!-- Mobile only CTA -->
+        <div class="nav-mobile-cta">
+          <a href="#contact" class="btn btn-primary btn-block">Get Started</a>
+        </div>
+      </nav>
+
+      <!-- Header Action Controls -->
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme color" title="Toggle theme">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Desktop Action Button -->
+        <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+
+        <!-- Hamburger Mobile Toggle -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="hero-badge animate-fade-in">
+            <span class="badge-dot"></span>
+            <span>Next-Generation Web Experiences</span>
+          </div>
+          
+          <h1 class="hero-title animate-fade-in-up">
+            Crafting digital products with <span class="gradient-text">precision</span> and <span class="gradient-text">elegance</span>.
+          </h1>
+
+          <p class="hero-subtitle animate-fade-in-up delay-1">
+            We build fast, responsive, and intuitive web solutions that elevate your brand. Thoughtfully engineered with semantic standards, fluid animations, and modern aesthetics.
+          </p>
+
+          <div class="hero-cta-group animate-fade-in-up delay-2">
+            <a href="#contact" class="btn btn-primary btn-lg interactive-btn">
+              <span>Start a Project</span>
+              <svg viewBox="0 0 20 20" fill="currentColor" class="btn-icon" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+            <a href="#showcase" class="btn btn-secondary btn-lg interactive-btn">
+              <span>Explore Work</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-stats animate-fade-in-up delay-3">
+            <div class="stat-card">
+              <span class="stat-number" data-target="99.9">99.9%</span>
+              <span class="stat-label">Uptime Reliability</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="150">150+</span>
+              <span class="stat-label">Projects Launched</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="4.9">4.9/5</span>
+              <span class="stat-label">Client Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Visual Card -->
+        <div class="hero-visual animate-fade-in delay-2">
+          <div class="interactive-card" id="hero-preview-card">
+            <div class="card-header-bar">
+              <div class="card-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="card-title-pill">novapulse-live-preview.js</div>
+              <div class="card-status-badge">
+                <span class="status-indicator"></span> Active
+              </div>
+            </div>
+
+            <div class="card-inner-body">
+              <div class="visual-metrics-row">
+                <div class="metric-box">
+                  <span class="metric-label">Performance</span>
+                  <span class="metric-val text-accent">100/100</span>
+                  <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-label">Accessibility</span>
+                  <span class="metric-val text-success">98%</span>
+                  <div class="progress-bar"><div class="progress-fill" style="width: 98%;"></div></div>
+                </div>
+              </div>
+
+              <!-- Interactive Controls inside Preview -->
+              <div class="interactive-preview-box">
+                <p class="preview-note">Interactive Component Sandbox</p>
+                <div class="preview-buttons">
+                  <button class="chip-btn active" data-filter="all">Modern</button>
+                  <button class="chip-btn" data-filter="minimal">Minimal</button>
+                  <button class="chip-btn" data-filter="vibrant">Vibrant</button>
+                </div>
+                <div class="preview-canvas" id="preview-canvas">
+                  <div class="pulse-circle"></div>
+                  <span id="canvas-text">Click the buttons to interact!</span>
+                </div>
+              </div>
+
+              <div class="card-footer-info">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Vanilla JS</span>
+                <span class="tech-tag">Zero Dependencies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features / Services Section -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">CORE CAPABILITIES</span>
+          <h2 class="section-title">Built with modern standards for exceptional speed & style</h2>
+          <p class="section-description">
+            Discover a clean architecture engineered from first principles. Everything is tailored for intuitive usability, pixel perfection, and buttery-smooth performance.
+          </p>
+
+          <!-- Interactive Category Filter -->
+          <div class="filter-group" role="tablist" aria-label="Feature categories">
+            <button class="filter-btn active" data-category="all" role="tab" aria-selected="true">All Capabilities</button>
+            <button class="filter-btn" data-category="design" role="tab" aria-selected="false">UI/UX Design</button>
+            <button class="filter-btn" data-category="dev" role="tab" aria-selected="false">Development</button>
+            <button class="filter-btn" data-category="performance" role="tab" aria-selected="false">Performance</button>
+          </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid" id="features-grid">
+          
+          <!-- Feature 1 -->
+          <article class="feature-card" data-category="design">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+                <circle cx="11" cy="11" r="2"></circle>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Design</span>
+            <h3 class="feature-title">Intuitive UI/UX Design</h3>
+            <p class="feature-text">
+              Crafted with balanced typography, harmonious contrast ratios, and purposeful negative space that guides users effortlessly.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-design">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card" data-category="dev">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Development</span>
+            <h3 class="feature-title">Fluid Responsive Layout</h3>
+            <p class="feature-text">
+              Flawless adaptation across mobile handsets, tablets, and 4K desktop screens through flexible grids and media queries.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-responsive">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card" data-category="performance">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Performance</span>
+            <h3 class="feature-title">Blazing Fast Speed</h3>
+            <p class="feature-text">
+              Zero heavy runtime overhead. Native CSS3 hardware-accelerated animations and vanilla JS maintain 60 FPS consistently.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-speed">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-card" data-category="design">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Design</span>
+            <h3 class="feature-title">Smart Dark/Light Mode</h3>
+            <p class="feature-text">
+              Comprehensive CSS variable system that remembers visitor preference and respects OS theme settings automatically.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-theme">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+          <!-- Feature 5 -->
+          <article class="feature-card" data-category="dev">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Development</span>
+            <h3 class="feature-title">Pure Semantic HTML5</h3>
+            <p class="feature-text">
+              Strict semantic markup with ARIA landmarks, keyboard accessibility, and SEO-optimized hierarchical layout.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-code">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+          <!-- Feature 6 -->
+          <article class="feature-card" data-category="performance">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <span class="feature-category-badge">Performance</span>
+            <h3 class="feature-title">Real-Time Validation</h3>
+            <p class="feature-text">
+              Interactive client-side form verification with immediate friendly guidance and animated toast notification alerts.
+            </p>
+            <button class="feature-link-btn" data-modal="modal-validation">
+              <span>Explore details</span> &rarr;
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase / Portfolio Section -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">SELECTED WORKS</span>
+          <h2 class="section-title">Designed with care, built to impress</h2>
+          <p class="section-description">
+            Explore curated conceptual and production projects demonstrating clean UI paradigms and fluid micro-interactions.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          
+          <!-- Item 1 -->
+          <div class="showcase-card">
+            <div class="showcase-visual showcase-gradient-1">
+              <div class="showcase-overlay">
+                <button class="btn btn-primary btn-sm showcase-preview-btn" data-project="Aether Dashboard">View Details</button>
+              </div>
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-chart"></div>
+                  <div class="mockup-lines"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tags">
+                <span class="tag">Analytics</span>
+                <span class="tag">Web App</span>
+              </div>
+              <h3 class="showcase-title">Aether Cloud Analytics</h3>
+              <p class="showcase-desc">Real-time telemetrics platform with customizable widgets and ultra-low latency charts.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="showcase-card">
+            <div class="showcase-visual showcase-gradient-2">
+              <div class="showcase-overlay">
+                <button class="btn btn-primary btn-sm showcase-preview-btn" data-project="Lumina Design System">View Details</button>
+              </div>
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-cards-row">
+                    <div class="mini-card"></div>
+                    <div class="mini-card active"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tags">
+                <span class="tag">Design System</span>
+                <span class="tag">UI Kit</span>
+              </div>
+              <h3 class="showcase-title">Lumina Design System</h3>
+              <p class="showcase-desc">Modern tokenized CSS framework with WCAG AAA accessibility compliance.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="showcase-card">
+            <div class="showcase-visual showcase-gradient-3">
+              <div class="showcase-overlay">
+                <button class="btn btn-primary btn-sm showcase-preview-btn" data-project="Krypton Commerce">View Details</button>
+              </div>
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-checkout">
+                    <div class="mini-checkout-item"></div>
+                    <div class="mini-checkout-btn"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tags">
+                <span class="tag">E-Commerce</span>
+                <span class="tag">Mobile First</span>
+              </div>
+              <h3 class="showcase-title">Krypton Commerce Suite</h3>
+              <p class="showcase-desc">Fluid checkout flow achieving 34% higher conversions and sub-second page loads.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container container-sm">
+        <div class="section-header text-center">
+          <span class="section-tag">COMMON QUESTIONS</span>
+          <h2 class="section-title">Everything you need to know</h2>
+          <p class="section-description">
+            Find answers to frequently asked questions about our technology stack, architecture, and design principles.
+          </p>
+        </div>
+
+        <div class="accordion" id="faq-accordion">
+          
+          <!-- FAQ Item 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-1">
+              <span class="accordion-question">Why build with pure Vanilla JavaScript and HTML5/CSS3?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content" id="faq-ans-1" hidden>
+              <div class="accordion-body">
+                Vanilla web standards provide maximum execution performance, zero build overhead, tiny bundle sizes, and complete resilience against external framework breaking changes. Modern CSS3 and ES6+ deliver everything required for stunning, responsive applications.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-2">
+              <span class="accordion-question">How does the Dark/Light mode theme system work?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content" id="faq-ans-2" hidden>
+              <div class="accordion-body">
+                The theme is powered by CSS custom properties (variables) defined on the root element. When toggled, JavaScript updates the <code>data-theme</code> attribute on the <code>&lt;html&gt;</code> element and persists the choice in browser <code>localStorage</code>, checking your OS color preference on initial visit.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-3">
+              <span class="accordion-question">Is the website fully responsive across all device sizes?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content" id="faq-ans-3" hidden>
+              <div class="accordion-body">
+                Yes! The layout is built using CSS Flexbox, CSS Grid, and fluid typography. It seamlessly adapts across small smartphones (320px+), tablets, notebooks, and large 4K widescreen monitors with zero horizontal overflow.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-4">
+              <span class="accordion-question">How does form validation protect user submissions?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content" id="faq-ans-4" hidden>
+              <div class="accordion-body">
+                The form combines standard HTML5 constraints (required, email types, minlengths) with proactive vanilla JS validation. Field inputs are checked on blur and input, displaying clear visual cues and error banners before sending simulated feedback.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-5">
+              <span class="accordion-question">Can I easily customize the color palette and typography?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content" id="faq-ans-5" hidden>
+              <div class="accordion-body">
+                Absolutely. All color codes, fonts, border radii, and spacing scales are centrally defined in the <code>:root</code> block of <code>style.css</code>. Changing a single variable automatically cascades through the entire site.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          
+          <!-- Contact Details Column -->
+          <div class="contact-info">
+            <span class="section-tag">LET'S CONNECT</span>
+            <h2 class="contact-title">Let's build something extraordinary together</h2>
+            <p class="contact-desc">
+              Have an idea, project inquiry, or just want to discuss modern front-end design? Fill in the details and we'll reply within 24 hours.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="method-label">Email Us</span>
+                  <a href="mailto:hello@novapulse.design" class="method-value">hello@novapulse.design</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="method-label">Response Time</span>
+                  <span class="method-value">Within 24 business hours</span>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="method-label">Studio Location</span>
+                  <span class="method-value">San Francisco, CA & Remote Worldwide</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick interactive test actions -->
+            <div class="quick-test-box">
+              <span class="quick-test-label">Instant Feedback Test:</span>
+              <div class="quick-test-buttons">
+                <button type="button" class="btn btn-outline btn-xs" id="trigger-sample-toast">Sample Toast Alert</button>
+                <button type="button" class="btn btn-outline btn-xs" id="fill-demo-data">Fill Demo Form</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <h3 class="form-title">Send a Message</h3>
+              <p class="form-subtitle">All fields marked with an asterisk (<span class="required-star">*</span>) are required.</p>
+
+              <!-- Name Field -->
+              <div class="form-group" id="group-name">
+                <label for="contact-name" class="form-label">
+                  Your Full Name <span class="required-star">*</span>
+                </label>
+                <div class="input-wrapper">
+                  <input 
+                    type="text" 
+                    id="contact-name" 
+                    name="name" 
+                    class="form-input" 
+                    placeholder="e.g. Alex Morgan"
+                    required
+                    minlength="2"
+                    autocomplete="name"
+                  >
+                  <span class="input-status-icon" aria-hidden="true"></span>
+                </div>
+                <span class="form-error" id="error-name" role="alert"></span>
+              </div>
+
+              <!-- Email Field -->
+              <div class="form-group" id="group-email">
+                <label for="contact-email" class="form-label">
+                  Email Address <span class="required-star">*</span>
+                </label>
+                <div class="input-wrapper">
+                  <input 
+                    type="email" 
+                    id="contact-email" 
+                    name="email" 
+                    class="form-input" 
+                    placeholder="alex@company.com"
+                    required
+                    autocomplete="email"
+                  >
+                  <span class="input-status-icon" aria-hidden="true"></span>
+                </div>
+                <span class="form-error" id="error-email" role="alert"></span>
+              </div>
+
+              <!-- Service Dropdown -->
+              <div class="form-group" id="group-service">
+                <label for="contact-service" class="form-label">Project Interest</label>
+                <div class="input-wrapper">
+                  <select id="contact-service" name="service" class="form-select">
+                    <option value="web-dev">Web Development</option>
+                    <option value="ui-ux">UI/UX Interface Design</option>
+                    <option value="brand">Brand Identity & Strategy</option>
+                    <option value="optimization">Performance & Optimization</option>
+                    <option value="other">General Consultation</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Message Field -->
+              <div class="form-group" id="group-message">
+                <div class="label-row">
+                  <label for="contact-message" class="form-label">
+                    Project Overview <span class="required-star">*</span>
+                  </label>
+                  <span class="char-count" id="message-char-count">0 / 500</span>
+                </div>
+                <div class="input-wrapper">
+                  <textarea 
+                    id="contact-message" 
+                    name="message" 
+                    class="form-textarea" 
+                    rows="4" 
+                    placeholder="Tell us about your project vision, timeline, or key objectives..."
+                    required
+                    minlength="10"
+                    maxlength="500"
+                  ></textarea>
+                  <span class="input-status-icon" aria-hidden="true"></span>
+                </div>
+                <span class="form-error" id="error-message" role="alert"></span>
+              </div>
+
+              <!-- Checkbox Consent -->
+              <div class="form-group" id="group-terms">
+                <label class="checkbox-label" for="contact-terms">
+                  <input type="checkbox" id="contact-terms" name="terms" class="form-checkbox" required>
+                  <span class="checkbox-custom"></span>
+                  <span class="checkbox-text">
+                    I agree to the <a href="#" class="inline-link" id="terms-link">Terms of Service</a> &amp; Privacy Policy. <span class="required-star">*</span>
+                  </span>
+                </label>
+                <span class="form-error" id="error-terms" role="alert"></span>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary btn-block btn-submit" id="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <svg viewBox="0 0 20 20" fill="currentColor" class="btn-icon" aria-hidden="true">
+                  <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+                </svg>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Project Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close dialog">&times;</button>
+      <div class="modal-header">
+        <span class="modal-tag" id="modal-tag">Project Spotlight</span>
+        <h3 class="modal-title" id="modal-title">Project Details</h3>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <p>This interactive modal demonstrates vanilla JS state handling, accessible focus management, and fluid CSS transitions.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="modal-action-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <aside class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></aside>
+
+  <!-- Back to Top Floating Action Button -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      
+      <div class="footer-brand-col">
+        <a href="#hero" class="brand-logo footer-logo">
+          <span class="logo-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M16 2L3 9L16 16L29 9L16 2Z" fill="currentColor"/>
+              <path d="M3 16L16 23L29 16" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M3 23L16 30L29 23" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </span>
+          <span class="logo-text">Nova<span>Pulse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Clean, accessible, and fast web design engineered with modern standards. Built with HTML5, CSS3, and Vanilla JavaScript.
+        </p>
+        <div class="footer-system-status">
+          <span class="status-pulse-dot"></span>
+          <span>All systems operational</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">Architecture</h4>
+        <ul class="footer-links">
+          <li><a href="#features">CSS3 Design System</a></li>
+          <li><a href="#hero">Fluid Typography</a></li>
+          <li><a href="#contact">Semantic Validation</a></li>
+          <li><a href="#faq">Zero Dependencies</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h4 class="footer-heading">Stay Connected</h4>
+        <p class="newsletter-desc">Subscribe for design inspiration and modern web engineering updates.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-input-group">
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-primary btn-newsletter" aria-label="Subscribe to newsletter">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 NovaPulse Studio. Crafted with vanilla HTML5, CSS3, and JavaScript.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <span>&bull;</span>
+          <a href="#">Terms of Use</a>
+          <span>&bull;</span>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
+
